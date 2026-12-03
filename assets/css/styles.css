@@ -491,6 +491,8 @@ a.info-row:hover { border-color: rgba(90,169,255,.45); color: #fff; }
 .xform-pair .ba-label { top: 12px; }
 .xform-pair figure:first-child .ba-label { left: 12px; }
 .xform-pair figure:last-child .ba-label { left: 12px; right: auto; background: rgba(45,132,237,.75); }
+.xform-wide { grid-column: 1 / -1; }
+.xform-wide .xform-pair figure { aspect-ratio: 4 / 3; }
 .xform-body { padding: 20px 22px; }
 .xform-body h3 { margin-bottom: 4px; }
 .xform-body p { margin: 0; color: var(--muted); font-size: .95rem; }
@@ -617,6 +619,8 @@ main > .section { content-visibility: auto; contain-intrinsic-size: auto 900px; 
   .mobile-cta a.primary { background: linear-gradient(180deg, #4a9bff, var(--blue-deep)); border-color: transparent; }
   .mobile-cta svg { width: 18px; height: 18px; }
   .xform-pair figure { aspect-ratio: 3 / 4.2; }
+  .xform-wide .xform-pair { grid-template-columns: 1fr; }
+  .xform-wide .xform-pair figure { aspect-ratio: 4 / 3; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
